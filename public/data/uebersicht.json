@@ -1,7 +1,7 @@
 {
-  "stand": "2026-11-29T12:07:06.278Z",
-  "anzahl": 701,
-  "zentren": 4321,
+  "stand": "2026-11-30T13:54:13.728Z",
+  "anzahl": 698,
+  "zentren": 4303,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -12,7 +12,7 @@
     {
       "key": "prostatakarzinom",
       "label": "Prostatakarzinom",
-      "anzahl": 62
+      "anzahl": 61
     },
     {
       "key": "lungenkarzinom",
@@ -87,7 +87,7 @@
     {
       "key": "non-hodgkin-lymphom",
       "label": "Non-Hodgkin-Lymphom",
-      "anzahl": 40
+      "anzahl": 39
     },
     {
       "key": "leukaemien",
@@ -97,7 +97,7 @@
     {
       "key": "multiples-myelom",
       "label": "Multiples Myelom",
-      "anzahl": 50
+      "anzahl": 49
     },
     {
       "key": "hirntumoren",
@@ -106,35 +106,37 @@
     }
   ],
   "ersteKennungen": {
-    "NCT06540872": {
-      "titel": "Multimodal Imaging With FAPI-PET/MRI in Breast Carcinoma-In-Situ for Detection o",
+    "NCT06982521": {
+      "titel": "Phase 3 Study of RLY-2608 + Fulvestrant vs Capivasertib + Fulvestrant as Treatme",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV"
+        "CTGOV",
+        "CTIS"
       ],
-      "zentren": 2
+      "zentren": 11
     },
-    "NCT07287098": {
-      "titel": "A Study of Imlunestrant (LY3484356) in Premenopausal Women With Estrogen Recepto",
+    "NCT06380751": {
+      "titel": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With C",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV"
+        "CTGOV",
+        "CTIS"
       ],
-      "zentren": 29
+      "zentren": 17
     },
-    "NCT06607757": {
-      "titel": "Capivasertib Plus Fulvestrant vs. Fulvestrant in Primary High-risk Lobular Breas",
+    "NCT05563220": {
+      "titel": "Open-Label Umbrella Study To Evaluate Safety And Efficacy Of Elacestrant In Vari",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 25
+      "zentren": 8
     }
   }
 }
