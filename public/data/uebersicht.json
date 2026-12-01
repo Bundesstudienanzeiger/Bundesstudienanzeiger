@@ -1,7 +1,7 @@
 {
-  "stand": "2026-11-30T13:54:13.728Z",
-  "anzahl": 698,
-  "zentren": 4303,
+  "stand": "2026-12-01T21:20:30.151Z",
+  "anzahl": 702,
+  "zentren": 4314,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -12,12 +12,12 @@
     {
       "key": "prostatakarzinom",
       "label": "Prostatakarzinom",
-      "anzahl": 61
+      "anzahl": 62
     },
     {
       "key": "lungenkarzinom",
       "label": "Lungenkarzinom",
-      "anzahl": 159
+      "anzahl": 161
     },
     {
       "key": "kolorektales-karzinom",
@@ -87,7 +87,7 @@
     {
       "key": "non-hodgkin-lymphom",
       "label": "Non-Hodgkin-Lymphom",
-      "anzahl": 39
+      "anzahl": 40
     },
     {
       "key": "leukaemien",
@@ -106,37 +106,35 @@
     }
   ],
   "ersteKennungen": {
-    "NCT06982521": {
-      "titel": "Phase 3 Study of RLY-2608 + Fulvestrant vs Capivasertib + Fulvestrant as Treatme",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV",
-        "CTIS"
-      ],
-      "zentren": 11
-    },
-    "NCT06380751": {
-      "titel": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With C",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV",
-        "CTIS"
-      ],
-      "zentren": 17
-    },
-    "NCT05563220": {
-      "titel": "Open-Label Umbrella Study To Evaluate Safety And Efficacy Of Elacestrant In Vari",
+    "NCT07060807": {
+      "titel": "A Clinical Study of Patritumab Deruxtecan to Treat Breast Cancer (MK-1022-016)",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 8
+      "zentren": 6
+    },
+    "NCT06607757": {
+      "titel": "Capivasertib Plus Fulvestrant vs. Fulvestrant in Primary High-risk Lobular Breas",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV"
+      ],
+      "zentren": 25
+    },
+    "NCT06207734": {
+      "titel": "Discontinuation of CDK4/6 Inhibitors in Patients With Metastatic HR Positive, HE",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV"
+      ],
+      "zentren": 13
     }
   }
 }
