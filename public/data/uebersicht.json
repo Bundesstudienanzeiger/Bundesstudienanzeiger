@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-01T21:20:30.151Z",
-  "anzahl": 702,
-  "zentren": 4314,
+  "stand": "2026-12-04T04:30:06.553Z",
+  "anzahl": 699,
+  "zentren": 4317,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -12,7 +12,7 @@
     {
       "key": "prostatakarzinom",
       "label": "Prostatakarzinom",
-      "anzahl": 62
+      "anzahl": 63
     },
     {
       "key": "lungenkarzinom",
@@ -22,7 +22,7 @@
     {
       "key": "kolorektales-karzinom",
       "label": "Kolorektales Karzinom",
-      "anzahl": 64
+      "anzahl": 60
     },
     {
       "key": "hautmelanom",
@@ -67,7 +67,7 @@
     {
       "key": "ovarialkarzinom",
       "label": "Ovarialkarzinom",
-      "anzahl": 33
+      "anzahl": 34
     },
     {
       "key": "schilddruesenkarzinom",
@@ -92,7 +92,7 @@
     {
       "key": "leukaemien",
       "label": "Leukämien",
-      "anzahl": 100
+      "anzahl": 99
     },
     {
       "key": "multiples-myelom",
@@ -106,35 +106,35 @@
     }
   ],
   "ersteKennungen": {
-    "NCT07060807": {
-      "titel": "A Clinical Study of Patritumab Deruxtecan to Treat Breast Cancer (MK-1022-016)",
+    "NCT07405801": {
+      "titel": "A Phase II Study Evaluating the Efficacy and Safety of Inavolisib Plus Ribocicli",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 6
+      "zentren": 5
     },
-    "NCT06607757": {
-      "titel": "Capivasertib Plus Fulvestrant vs. Fulvestrant in Primary High-risk Lobular Breas",
+    "NCT06643585": {
+      "titel": "A Randomized Secondary Adjuvant Treatment Intervention Study Comparing Trastuzum",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 25
+      "zentren": 1
     },
-    "NCT06207734": {
-      "titel": "Discontinuation of CDK4/6 Inhibitors in Patients With Metastatic HR Positive, HE",
+    "NCT07647328": {
+      "titel": "A Phase IIIb Study to Evaluate Camizestrant Plus Ribociclib in ER-positive, HER2",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 13
+      "zentren": 9
     }
   }
 }
