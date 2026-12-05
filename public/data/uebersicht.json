@@ -1,23 +1,23 @@
 {
-  "stand": "2026-12-04T04:30:06.553Z",
-  "anzahl": 699,
-  "zentren": 4317,
+  "stand": "2026-12-05T12:09:55.719Z",
+  "anzahl": 703,
+  "zentren": 4312,
   "fehler": 0,
   "proEntitaet": [
     {
       "key": "mammakarzinom",
       "label": "Mammakarzinom",
-      "anzahl": 99
+      "anzahl": 98
     },
     {
       "key": "prostatakarzinom",
       "label": "Prostatakarzinom",
-      "anzahl": 63
+      "anzahl": 62
     },
     {
       "key": "lungenkarzinom",
       "label": "Lungenkarzinom",
-      "anzahl": 161
+      "anzahl": 163
     },
     {
       "key": "kolorektales-karzinom",
@@ -97,7 +97,7 @@
     {
       "key": "multiples-myelom",
       "label": "Multiples Myelom",
-      "anzahl": 49
+      "anzahl": 52
     },
     {
       "key": "hirntumoren",
@@ -106,35 +106,36 @@
     }
   ],
   "ersteKennungen": {
-    "NCT07405801": {
-      "titel": "A Phase II Study Evaluating the Efficacy and Safety of Inavolisib Plus Ribocicli",
+    "NCT05774951": {
+      "titel": "A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years ",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 5
+      "zentren": 35
     },
-    "NCT06643585": {
-      "titel": "A Randomized Secondary Adjuvant Treatment Intervention Study Comparing Trastuzum",
+    "NCT06081244": {
+      "titel": "NeoAdj. Therapy Comparing Sacituzumab Govitecan (SG) vs. SG+Pembrolizumab in Low",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV"
+        "CTGOV",
+        "CTIS"
       ],
-      "zentren": 1
+      "zentren": 43
     },
-    "NCT07647328": {
-      "titel": "A Phase IIIb Study to Evaluate Camizestrant Plus Ribociclib in ER-positive, HER2",
+    "NCT05563220": {
+      "titel": "Open-Label Umbrella Study To Evaluate Safety And Efficacy Of Elacestrant In Vari",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 9
+      "zentren": 8
     }
   }
 }
