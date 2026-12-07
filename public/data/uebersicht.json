@@ -1,18 +1,18 @@
 {
-  "stand": "2026-12-06T12:05:43.070Z",
-  "anzahl": 703,
-  "zentren": 4312,
+  "stand": "2026-12-07T13:42:38.320Z",
+  "anzahl": 706,
+  "zentren": 4338,
   "fehler": 0,
   "proEntitaet": [
     {
       "key": "mammakarzinom",
       "label": "Mammakarzinom",
-      "anzahl": 98
+      "anzahl": 99
     },
     {
       "key": "prostatakarzinom",
       "label": "Prostatakarzinom",
-      "anzahl": 62
+      "anzahl": 63
     },
     {
       "key": "lungenkarzinom",
@@ -92,7 +92,7 @@
     {
       "key": "leukaemien",
       "label": "Leukämien",
-      "anzahl": 99
+      "anzahl": 100
     },
     {
       "key": "multiples-myelom",
@@ -106,18 +106,8 @@
     }
   ],
   "ersteKennungen": {
-    "NCT05774951": {
-      "titel": "A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years ",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV"
-      ],
-      "zentren": 35
-    },
-    "NCT06081244": {
-      "titel": "NeoAdj. Therapy Comparing Sacituzumab Govitecan (SG) vs. SG+Pembrolizumab in Low",
+    "NCT06380751": {
+      "titel": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With C",
       "entitaeten": [
         "mammakarzinom"
       ],
@@ -125,17 +115,36 @@
         "CTGOV",
         "CTIS"
       ],
-      "zentren": 43
+      "zentren": 17
     },
-    "NCT05563220": {
-      "titel": "Open-Label Umbrella Study To Evaluate Safety And Efficacy Of Elacestrant In Vari",
+    "NCT06726148": {
+      "titel": "Study of ECI830 Single Agent or in Combination in Patients With Advanced HR+/HER",
       "entitaeten": [
-        "mammakarzinom"
+        "mammakarzinom",
+        "lungenkarzinom"
+      ],
+      "quellen": [
+        "CTGOV",
+        "CTIS"
+      ],
+      "zentren": 3
+    },
+    "NCT04585750": {
+      "titel": "The Evaluation of PC14586 in Patients With Advanced Solid Tumors Harboring a TP5",
+      "entitaeten": [
+        "mammakarzinom",
+        "prostatakarzinom",
+        "lungenkarzinom",
+        "kolorektales-karzinom",
+        "harnblasenkarzinom",
+        "endometriumkarzinom",
+        "ovarialkarzinom",
+        "kopf-hals-karzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 8
+      "zentren": 5
     }
   }
 }
