@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-07T13:42:38.320Z",
-  "anzahl": 706,
-  "zentren": 4338,
+  "stand": "2026-12-09T16:58:20.001Z",
+  "anzahl": 707,
+  "zentren": 4349,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -92,7 +92,7 @@
     {
       "key": "leukaemien",
       "label": "Leukämien",
-      "anzahl": 100
+      "anzahl": 101
     },
     {
       "key": "multiples-myelom",
@@ -117,32 +117,25 @@
       ],
       "zentren": 17
     },
-    "NCT06726148": {
-      "titel": "Study of ECI830 Single Agent or in Combination in Patients With Advanced HR+/HER",
+    "NCT07492641": {
+      "titel": "BGB-43395 Plus Letrozole Versus CDK4/6i Plus Letrozole for Patients With Advance",
       "entitaeten": [
-        "mammakarzinom",
-        "lungenkarzinom"
+        "mammakarzinom"
       ],
       "quellen": [
         "CTGOV",
         "CTIS"
       ],
-      "zentren": 3
+      "zentren": 7
     },
-    "NCT04585750": {
-      "titel": "The Evaluation of PC14586 in Patients With Advanced Solid Tumors Harboring a TP5",
+    "NCT07085767": {
+      "titel": "Palazestrant in Combination With Ribociclib for the First-line Treatment of ER+/",
       "entitaeten": [
-        "mammakarzinom",
-        "prostatakarzinom",
-        "lungenkarzinom",
-        "kolorektales-karzinom",
-        "harnblasenkarzinom",
-        "endometriumkarzinom",
-        "ovarialkarzinom",
-        "kopf-hals-karzinom"
+        "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV"
+        "CTGOV",
+        "CTIS"
       ],
       "zentren": 5
     }
