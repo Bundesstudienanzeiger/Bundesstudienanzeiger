@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-09T16:58:20.001Z",
+  "stand": "2026-12-10T18:29:01.152Z",
   "anzahl": 707,
-  "zentren": 4349,
+  "zentren": 4336,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -106,8 +106,8 @@
     }
   ],
   "ersteKennungen": {
-    "NCT06380751": {
-      "titel": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With C",
+    "NCT06982521": {
+      "titel": "Phase 3 Study of RLY-2608 + Fulvestrant vs Capivasertib + Fulvestrant as Treatme",
       "entitaeten": [
         "mammakarzinom"
       ],
@@ -115,29 +115,31 @@
         "CTGOV",
         "CTIS"
       ],
-      "zentren": 17
+      "zentren": 11
     },
-    "NCT07492641": {
-      "titel": "BGB-43395 Plus Letrozole Versus CDK4/6i Plus Letrozole for Patients With Advance",
+    "NCT05417594": {
+      "titel": "Study of AZD9574 as Monotherapy and in Combination With Anti-cancer Agents in Pa",
       "entitaeten": [
-        "mammakarzinom"
+        "mammakarzinom",
+        "prostatakarzinom",
+        "pankreaskarzinom",
+        "ovarialkarzinom",
+        "hirntumoren"
       ],
       "quellen": [
-        "CTGOV",
-        "CTIS"
+        "CTGOV"
       ],
-      "zentren": 7
+      "zentren": 4
     },
-    "NCT07085767": {
-      "titel": "Palazestrant in Combination With Ribociclib for the First-line Treatment of ER+/",
+    "NCT07060807": {
+      "titel": "A Clinical Study of Patritumab Deruxtecan to Treat Breast Cancer (MK-1022-016)",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV",
-        "CTIS"
+        "CTGOV"
       ],
-      "zentren": 5
+      "zentren": 6
     }
   }
 }
