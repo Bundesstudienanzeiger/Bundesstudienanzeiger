@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-10T18:29:01.152Z",
+  "stand": "2026-12-11T19:48:03.803Z",
   "anzahl": 707,
-  "zentren": 4336,
+  "zentren": 4337,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -106,8 +106,30 @@
     }
   ],
   "ersteKennungen": {
-    "NCT06982521": {
-      "titel": "Phase 3 Study of RLY-2608 + Fulvestrant vs Capivasertib + Fulvestrant as Treatme",
+    "NCT06726148": {
+      "titel": "Study of ECI830 Single Agent or in Combination in Patients With Advanced HR+/HER",
+      "entitaeten": [
+        "mammakarzinom",
+        "lungenkarzinom"
+      ],
+      "quellen": [
+        "CTGOV",
+        "CTIS"
+      ],
+      "zentren": 3
+    },
+    "NCT03424005": {
+      "titel": "A Study Evaluating the Efficacy and Safety of Multiple Treatment Combinations in",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV"
+      ],
+      "zentren": 2
+    },
+    "NCT06201234": {
+      "titel": "Evaluating the Addition of Elacestrant (Oral SERD) to Olaparib (PARP-inhibitor) ",
       "entitaeten": [
         "mammakarzinom"
       ],
@@ -115,31 +137,7 @@
         "CTGOV",
         "CTIS"
       ],
-      "zentren": 11
-    },
-    "NCT05417594": {
-      "titel": "Study of AZD9574 as Monotherapy and in Combination With Anti-cancer Agents in Pa",
-      "entitaeten": [
-        "mammakarzinom",
-        "prostatakarzinom",
-        "pankreaskarzinom",
-        "ovarialkarzinom",
-        "hirntumoren"
-      ],
-      "quellen": [
-        "CTGOV"
-      ],
-      "zentren": 4
-    },
-    "NCT07060807": {
-      "titel": "A Clinical Study of Patritumab Deruxtecan to Treat Breast Cancer (MK-1022-016)",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV"
-      ],
-      "zentren": 6
+      "zentren": 36
     }
   }
 }
