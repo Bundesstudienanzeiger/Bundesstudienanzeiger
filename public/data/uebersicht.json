@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-13T17:58:47.798Z",
+  "stand": "2026-12-14T19:33:34.972Z",
   "anzahl": 708,
-  "zentren": 4337,
+  "zentren": 4342,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -17,12 +17,12 @@
     {
       "key": "lungenkarzinom",
       "label": "Lungenkarzinom",
-      "anzahl": 163
+      "anzahl": 164
     },
     {
       "key": "kolorektales-karzinom",
       "label": "Kolorektales Karzinom",
-      "anzahl": 60
+      "anzahl": 61
     },
     {
       "key": "hautmelanom",
@@ -82,7 +82,7 @@
     {
       "key": "oesophaguskarzinom",
       "label": "Ösophaguskarzinom",
-      "anzahl": 29
+      "anzahl": 28
     },
     {
       "key": "non-hodgkin-lymphom",
@@ -106,30 +106,28 @@
     }
   ],
   "ersteKennungen": {
-    "NCT06726148": {
-      "titel": "Study of ECI830 Single Agent or in Combination in Patients With Advanced HR+/HER",
-      "entitaeten": [
-        "mammakarzinom",
-        "lungenkarzinom"
-      ],
-      "quellen": [
-        "CTGOV",
-        "CTIS"
-      ],
-      "zentren": 3
-    },
-    "NCT03424005": {
-      "titel": "A Study Evaluating the Efficacy and Safety of Multiple Treatment Combinations in",
+    "NCT07647328": {
+      "titel": "A Phase IIIb Study to Evaluate Camizestrant Plus Ribociclib in ER-positive, HER2",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 2
+      "zentren": 9
     },
-    "NCT06201234": {
-      "titel": "Evaluating the Addition of Elacestrant (Oral SERD) to Olaparib (PARP-inhibitor) ",
+    "NCT07100106": {
+      "titel": "A Study to Evaluate the Effect of GDC-4198 Alone and in Combination With Giredes",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV"
+      ],
+      "zentren": 6
+    },
+    "NCT06382948": {
+      "titel": "Elacestrant + Everolimus in Patients ER+/HER2-, ESR1mut, Advanced Breast Cancer ",
       "entitaeten": [
         "mammakarzinom"
       ],
@@ -137,7 +135,7 @@
         "CTGOV",
         "CTIS"
       ],
-      "zentren": 36
+      "zentren": 7
     }
   }
 }
