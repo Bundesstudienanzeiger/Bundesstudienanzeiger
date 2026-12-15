@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-14T19:33:34.972Z",
-  "anzahl": 708,
-  "zentren": 4342,
+  "stand": "2026-12-15T23:20:51.163Z",
+  "anzahl": 710,
+  "zentren": 4343,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -17,7 +17,7 @@
     {
       "key": "lungenkarzinom",
       "label": "Lungenkarzinom",
-      "anzahl": 164
+      "anzahl": 165
     },
     {
       "key": "kolorektales-karzinom",
@@ -92,7 +92,7 @@
     {
       "key": "leukaemien",
       "label": "Leukämien",
-      "anzahl": 101
+      "anzahl": 102
     },
     {
       "key": "multiples-myelom",
@@ -106,28 +106,8 @@
     }
   ],
   "ersteKennungen": {
-    "NCT07647328": {
-      "titel": "A Phase IIIb Study to Evaluate Camizestrant Plus Ribociclib in ER-positive, HER2",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV"
-      ],
-      "zentren": 9
-    },
-    "NCT07100106": {
-      "titel": "A Study to Evaluate the Effect of GDC-4198 Alone and in Combination With Giredes",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV"
-      ],
-      "zentren": 6
-    },
-    "NCT06382948": {
-      "titel": "Elacestrant + Everolimus in Patients ER+/HER2-, ESR1mut, Advanced Breast Cancer ",
+    "NCT06486883": {
+      "titel": "Safety and Efficacy of T-DXd vs. CDK4/6i-based ET as First-line Therapy of HR-po",
       "entitaeten": [
         "mammakarzinom"
       ],
@@ -135,7 +115,29 @@
         "CTGOV",
         "CTIS"
       ],
-      "zentren": 7
+      "zentren": 5
+    },
+    "NCT06393374": {
+      "titel": "Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did ",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV",
+        "CTIS"
+      ],
+      "zentren": 19
+    },
+    "NCT05704829": {
+      "titel": "NeoAdjuvant Therapy With Trastuzumab-deruxtecan Versus Chemotherapy+Trastuzumab+",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV",
+        "CTIS"
+      ],
+      "zentren": 44
     }
   }
 }
