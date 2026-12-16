@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-15T23:20:51.163Z",
-  "anzahl": 710,
-  "zentren": 4343,
+  "stand": "2026-12-16T14:34:48.166Z",
+  "anzahl": 712,
+  "zentren": 4351,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -12,7 +12,7 @@
     {
       "key": "prostatakarzinom",
       "label": "Prostatakarzinom",
-      "anzahl": 64
+      "anzahl": 65
     },
     {
       "key": "lungenkarzinom",
@@ -87,7 +87,7 @@
     {
       "key": "non-hodgkin-lymphom",
       "label": "Non-Hodgkin-Lymphom",
-      "anzahl": 40
+      "anzahl": 41
     },
     {
       "key": "leukaemien",
@@ -117,27 +117,25 @@
       ],
       "zentren": 5
     },
-    "NCT06393374": {
-      "titel": "Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did ",
+    "NCT06926868": {
+      "titel": "A Study of Izalontamab Brengitecan Versus Chemotherapy in Participants With Prev",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV",
-        "CTIS"
+        "CTGOV"
       ],
-      "zentren": 19
+      "zentren": 16
     },
-    "NCT05704829": {
-      "titel": "NeoAdjuvant Therapy With Trastuzumab-deruxtecan Versus Chemotherapy+Trastuzumab+",
+    "NCT06207734": {
+      "titel": "Discontinuation of CDK4/6 Inhibitors in Patients With Metastatic HR Positive, HE",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV",
-        "CTIS"
+        "CTGOV"
       ],
-      "zentren": 44
+      "zentren": 13
     }
   }
 }
