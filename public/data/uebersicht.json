@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-16T14:34:48.166Z",
-  "anzahl": 712,
+  "stand": "2026-12-17T10:01:36.696Z",
+  "anzahl": 710,
   "zentren": 4351,
   "fehler": 0,
   "proEntitaet": [
@@ -12,7 +12,7 @@
     {
       "key": "prostatakarzinom",
       "label": "Prostatakarzinom",
-      "anzahl": 65
+      "anzahl": 64
     },
     {
       "key": "lungenkarzinom",
@@ -92,7 +92,7 @@
     {
       "key": "leukaemien",
       "label": "Leukämien",
-      "anzahl": 102
+      "anzahl": 101
     },
     {
       "key": "multiples-myelom",
