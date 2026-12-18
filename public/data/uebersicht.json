@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-17T10:01:36.696Z",
+  "stand": "2026-12-18T09:47:35.558Z",
   "anzahl": 710,
-  "zentren": 4351,
+  "zentren": 4350,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -17,7 +17,7 @@
     {
       "key": "lungenkarzinom",
       "label": "Lungenkarzinom",
-      "anzahl": 165
+      "anzahl": 166
     },
     {
       "key": "kolorektales-karzinom",
@@ -57,7 +57,7 @@
     {
       "key": "endometriumkarzinom",
       "label": "Endometriumkarzinom",
-      "anzahl": 22
+      "anzahl": 21
     },
     {
       "key": "zervixkarzinom",
@@ -106,8 +106,18 @@
     }
   ],
   "ersteKennungen": {
-    "NCT06486883": {
-      "titel": "Safety and Efficacy of T-DXd vs. CDK4/6i-based ET as First-line Therapy of HR-po",
+    "NCT07100106": {
+      "titel": "A Study to Evaluate the Effect of GDC-4198 Alone and in Combination With Giredes",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV"
+      ],
+      "zentren": 6
+    },
+    "NCT06201234": {
+      "titel": "Evaluating the Addition of Elacestrant (Oral SERD) to Olaparib (PARP-inhibitor) ",
       "entitaeten": [
         "mammakarzinom"
       ],
@@ -115,27 +125,17 @@
         "CTGOV",
         "CTIS"
       ],
-      "zentren": 5
+      "zentren": 36
     },
-    "NCT06926868": {
-      "titel": "A Study of Izalontamab Brengitecan Versus Chemotherapy in Participants With Prev",
+    "NCT05774951": {
+      "titel": "A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years ",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 16
-    },
-    "NCT06207734": {
-      "titel": "Discontinuation of CDK4/6 Inhibitors in Patients With Metastatic HR Positive, HE",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV"
-      ],
-      "zentren": 13
+      "zentren": 35
     }
   }
 }
