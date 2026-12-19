@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-18T09:47:35.558Z",
+  "stand": "2026-12-19T09:24:03.329Z",
   "anzahl": 710,
-  "zentren": 4350,
+  "zentren": 4361,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -87,17 +87,17 @@
     {
       "key": "non-hodgkin-lymphom",
       "label": "Non-Hodgkin-Lymphom",
-      "anzahl": 41
+      "anzahl": 42
     },
     {
       "key": "leukaemien",
       "label": "Leukämien",
-      "anzahl": 101
+      "anzahl": 102
     },
     {
       "key": "multiples-myelom",
       "label": "Multiples Myelom",
-      "anzahl": 52
+      "anzahl": 51
     },
     {
       "key": "hirntumoren",
@@ -106,36 +106,35 @@
     }
   ],
   "ersteKennungen": {
-    "NCT07100106": {
-      "titel": "A Study to Evaluate the Effect of GDC-4198 Alone and in Combination With Giredes",
+    "NCT06631092": {
+      "titel": "Personalised Neoantigen-targeting Cancer Vaccine NECVAX-NEO1 in Neoadjuvant Trip",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 6
+      "zentren": 2
     },
-    "NCT06201234": {
-      "titel": "Evaluating the Addition of Elacestrant (Oral SERD) to Olaparib (PARP-inhibitor) ",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV",
-        "CTIS"
-      ],
-      "zentren": 36
-    },
-    "NCT05774951": {
-      "titel": "A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years ",
+    "NCT07237256": {
+      "titel": "Chemotherapy De-escalation in HR +, HER2-, Intermediate-risk Early Breast Cancer",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 35
+      "zentren": 28
+    },
+    "NCT07195227": {
+      "titel": "Efficacy and Safety of Camizestrant Plus Ribociclib in Patients With Breast Canc",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV"
+      ],
+      "zentren": 1
     }
   }
 }
