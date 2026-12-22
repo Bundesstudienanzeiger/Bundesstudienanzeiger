@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-21T10:48:16.595Z",
-  "anzahl": 710,
-  "zentren": 4361,
+  "stand": "2026-12-22T10:27:33.772Z",
+  "anzahl": 709,
+  "zentren": 4340,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -87,12 +87,12 @@
     {
       "key": "non-hodgkin-lymphom",
       "label": "Non-Hodgkin-Lymphom",
-      "anzahl": 42
+      "anzahl": 41
     },
     {
       "key": "leukaemien",
       "label": "Leukämien",
-      "anzahl": 102
+      "anzahl": 101
     },
     {
       "key": "multiples-myelom",
@@ -106,35 +106,36 @@
     }
   ],
   "ersteKennungen": {
-    "NCT06631092": {
-      "titel": "Personalised Neoantigen-targeting Cancer Vaccine NECVAX-NEO1 in Neoadjuvant Trip",
+    "NCT07174336": {
+      "titel": "A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in P",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 2
+      "zentren": 23
     },
-    "NCT07237256": {
-      "titel": "Chemotherapy De-escalation in HR +, HER2-, Intermediate-risk Early Breast Cancer",
+    "NCT06081244": {
+      "titel": "NeoAdj. Therapy Comparing Sacituzumab Govitecan (SG) vs. SG+Pembrolizumab in Low",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV"
+        "CTGOV",
+        "CTIS"
       ],
-      "zentren": 28
+      "zentren": 43
     },
-    "NCT07195227": {
-      "titel": "Efficacy and Safety of Camizestrant Plus Ribociclib in Patients With Breast Canc",
+    "NCT07647328": {
+      "titel": "A Phase IIIb Study to Evaluate Camizestrant Plus Ribociclib in ER-positive, HER2",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 1
+      "zentren": 9
     }
   }
 }
