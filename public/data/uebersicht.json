@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-22T10:27:33.772Z",
-  "anzahl": 709,
-  "zentren": 4340,
+  "stand": "2026-12-23T10:18:28.162Z",
+  "anzahl": 705,
+  "zentren": 4336,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -12,17 +12,17 @@
     {
       "key": "prostatakarzinom",
       "label": "Prostatakarzinom",
-      "anzahl": 64
+      "anzahl": 62
     },
     {
       "key": "lungenkarzinom",
       "label": "Lungenkarzinom",
-      "anzahl": 166
+      "anzahl": 165
     },
     {
       "key": "kolorektales-karzinom",
       "label": "Kolorektales Karzinom",
-      "anzahl": 61
+      "anzahl": 60
     },
     {
       "key": "hautmelanom",
@@ -106,36 +106,35 @@
     }
   ],
   "ersteKennungen": {
-    "NCT07174336": {
-      "titel": "A Study of Tersolisib (LY4064809/STX-478) With Other Anti-Cancer Treatments in P",
+    "NCT06966700": {
+      "titel": "A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Br",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 23
+      "zentren": 6
     },
-    "NCT06081244": {
-      "titel": "NeoAdj. Therapy Comparing Sacituzumab Govitecan (SG) vs. SG+Pembrolizumab in Low",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV",
-        "CTIS"
-      ],
-      "zentren": 43
-    },
-    "NCT07647328": {
-      "titel": "A Phase IIIb Study to Evaluate Camizestrant Plus Ribociclib in ER-positive, HER2",
+    "NCT06607757": {
+      "titel": "Capivasertib Plus Fulvestrant vs. Fulvestrant in Primary High-risk Lobular Breas",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 9
+      "zentren": 25
+    },
+    "NCT07237256": {
+      "titel": "Chemotherapy De-escalation in HR +, HER2-, Intermediate-risk Early Breast Cancer",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV"
+      ],
+      "zentren": 28
     }
   }
 }
