@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-23T10:18:28.162Z",
-  "anzahl": 705,
+  "stand": "2026-12-24T10:34:16.950Z",
+  "anzahl": 704,
   "zentren": 4336,
   "fehler": 0,
   "proEntitaet": [
@@ -12,7 +12,7 @@
     {
       "key": "prostatakarzinom",
       "label": "Prostatakarzinom",
-      "anzahl": 62
+      "anzahl": 61
     },
     {
       "key": "lungenkarzinom",
