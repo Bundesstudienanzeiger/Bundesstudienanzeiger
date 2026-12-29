@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-28T11:45:29.141Z",
-  "anzahl": 704,
-  "zentren": 4336,
+  "stand": "2026-12-29T11:14:55.797Z",
+  "anzahl": 705,
+  "zentren": 4359,
   "fehler": 0,
   "proEntitaet": [
     {
@@ -17,7 +17,7 @@
     {
       "key": "lungenkarzinom",
       "label": "Lungenkarzinom",
-      "anzahl": 165
+      "anzahl": 163
     },
     {
       "key": "kolorektales-karzinom",
@@ -32,7 +32,7 @@
     {
       "key": "harnblasenkarzinom",
       "label": "Harnblasenkarzinom",
-      "anzahl": 20
+      "anzahl": 21
     },
     {
       "key": "nierenzellkarzinom",
@@ -42,7 +42,7 @@
     {
       "key": "pankreaskarzinom",
       "label": "Pankreaskarzinom",
-      "anzahl": 23
+      "anzahl": 24
     },
     {
       "key": "magenkarzinom",
@@ -77,7 +77,7 @@
     {
       "key": "kopf-hals-karzinom",
       "label": "Kopf-Hals-Karzinom",
-      "anzahl": 28
+      "anzahl": 27
     },
     {
       "key": "oesophaguskarzinom",
@@ -92,7 +92,7 @@
     {
       "key": "leukaemien",
       "label": "Leukämien",
-      "anzahl": 101
+      "anzahl": 102
     },
     {
       "key": "multiples-myelom",
@@ -106,35 +106,37 @@
     }
   ],
   "ersteKennungen": {
-    "NCT06966700": {
-      "titel": "A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Br",
+    "NCT05332561": {
+      "titel": "Genomics Guided Targeted Post-neoadjuvant Therapy in Patients With Early Breast ",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV"
+        "CTGOV",
+        "CTIS"
       ],
-      "zentren": 6
+      "zentren": 9
     },
-    "NCT06607757": {
-      "titel": "Capivasertib Plus Fulvestrant vs. Fulvestrant in Primary High-risk Lobular Breas",
+    "NCT06103864": {
+      "titel": "A Phase III Study of Dato-DXd With or Without Durvalumab Compared With Investiga",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 25
+      "zentren": 8
     },
-    "NCT07237256": {
-      "titel": "Chemotherapy De-escalation in HR +, HER2-, Intermediate-risk Early Breast Cancer",
+    "NCT06393374": {
+      "titel": "Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did ",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
-        "CTGOV"
+        "CTGOV",
+        "CTIS"
       ],
-      "zentren": 28
+      "zentren": 19
     }
   }
 }
