@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-29T11:14:55.797Z",
-  "anzahl": 705,
+  "stand": "2026-12-30T10:55:39.904Z",
+  "anzahl": 703,
   "zentren": 4359,
   "fehler": 0,
   "proEntitaet": [
@@ -42,7 +42,7 @@
     {
       "key": "pankreaskarzinom",
       "label": "Pankreaskarzinom",
-      "anzahl": 24
+      "anzahl": 22
     },
     {
       "key": "magenkarzinom",
@@ -106,29 +106,28 @@
     }
   ],
   "ersteKennungen": {
-    "NCT05332561": {
-      "titel": "Genomics Guided Targeted Post-neoadjuvant Therapy in Patients With Early Breast ",
-      "entitaeten": [
-        "mammakarzinom"
-      ],
-      "quellen": [
-        "CTGOV",
-        "CTIS"
-      ],
-      "zentren": 9
-    },
-    "NCT06103864": {
-      "titel": "A Phase III Study of Dato-DXd With or Without Durvalumab Compared With Investiga",
+    "NCT07287098": {
+      "titel": "A Study of Imlunestrant (LY3484356) in Premenopausal Women With Estrogen Recepto",
       "entitaeten": [
         "mammakarzinom"
       ],
       "quellen": [
         "CTGOV"
       ],
-      "zentren": 8
+      "zentren": 29
     },
-    "NCT06393374": {
-      "titel": "Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did ",
+    "NCT07062965": {
+      "titel": "A Study to Learn About the Study Medicine Called PF-07248144 in Combination With",
+      "entitaeten": [
+        "mammakarzinom"
+      ],
+      "quellen": [
+        "CTGOV"
+      ],
+      "zentren": 10
+    },
+    "NCT06382948": {
+      "titel": "Elacestrant + Everolimus in Patients ER+/HER2-, ESR1mut, Advanced Breast Cancer ",
       "entitaeten": [
         "mammakarzinom"
       ],
@@ -136,7 +135,7 @@
         "CTGOV",
         "CTIS"
       ],
-      "zentren": 19
+      "zentren": 7
     }
   }
 }
