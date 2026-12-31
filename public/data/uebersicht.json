@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-30T10:55:39.904Z",
-  "anzahl": 703,
+  "stand": "2026-12-31T11:11:08.355Z",
+  "anzahl": 704,
   "zentren": 4359,
   "fehler": 0,
   "proEntitaet": [
@@ -42,7 +42,7 @@
     {
       "key": "pankreaskarzinom",
       "label": "Pankreaskarzinom",
-      "anzahl": 22
+      "anzahl": 24
     },
     {
       "key": "magenkarzinom",
@@ -97,7 +97,7 @@
     {
       "key": "multiples-myelom",
       "label": "Multiples Myelom",
-      "anzahl": 51
+      "anzahl": 50
     },
     {
       "key": "hirntumoren",
